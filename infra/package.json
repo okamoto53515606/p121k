@@ -9,7 +9,7 @@
     "cdk": "cdk"
   },
   "dependencies": {
-    "aws-cdk-lib": "^2.278.0",
+    "aws-cdk-lib": "^2.279.0",
     "constructs": "^10.8.1"
   },
   "devDependencies": {
@@ -20,5 +20,10 @@
     "ts-jest": "^29.4.15",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "cross-spawn": "^7.1.2",
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.12"
   }
 }
